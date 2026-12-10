@@ -1,0 +1,31 @@
+{
+  "name": "DiGi HuB PRO - DiGi Bill Pay",
+  "short_name": "DiGi Bill Pay",
+  "description": "KSEB, Water, DTH & Mobile Recharge Bill Payment, Multi-line OCR Scanner & A6 Dual Receipt Workstation",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070c",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-hd.png",
+      "sizes": "2048x2048",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
